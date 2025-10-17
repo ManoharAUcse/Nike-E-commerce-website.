@@ -1,0 +1,90 @@
+/* Import modern font - Inter is a great choice for this style */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Inter', sans-serif;
+}
+
+body {
+  min-height: 100vh;
+  /* Dark, space-blue gradient background, similar to Hotstar's theme */
+  background: linear-gradient(135deg, #040714, #13172A);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #f9f9f9;
+}
+
+.login-container {
+  /* Semi-transparent dark container for a layered look */
+  background: rgba(19, 23, 42, 0.8);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  padding: 40px 30px;
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+  width: 100%;
+  max-width: 400px;
+  /* Adding a subtle blur effect for modern UI feel */
+  backdrop-filter: blur(10px);
+}
+
+.login-container h2 {
+  text-align: center;
+  margin-bottom: 24px;
+  font-size: 28px;
+  font-weight: 700;
+  color: #f9f9f9;
+}
+
+form label {
+  display: block;
+  margin-bottom: 8px;
+  font-size: 14px;
+  color: #e1e6f0;
+  font-weight: 600;
+}
+
+form input {
+  width: 100%;
+  padding: 14px;
+  margin-bottom: 20px;
+  background-color: #31364A;
+  border: 1px solid #454c66;
+  border-radius: 8px;
+  font-size: 16px;
+  color: #f9f9f9;
+  transition: all 0.3s ease;
+}
+
+form input::placeholder {
+    color: #8c93a9;
+}
+
+form input:focus {
+  outline: none;
+  /* Hotstar's signature blue for focus highlight */
+  border-color: #1f80e0;
+  box-shadow: 0 0 0 4px rgba(31, 128, 224, 0.2);
+}
+
+button[type="submit"] {
+  width: 100%;
+  padding: 14px;
+  /* Signature blue call-to-action button */
+  background-color: #1f80e0;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+button[type="submit"]:hover {
+  /* Slightly lighter blue on hover for interactivity */
+  background-color: #2a8eef;
+}
